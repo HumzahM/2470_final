@@ -8,6 +8,23 @@ just before a burst of Reuters news, and the news itself. It predicts the price 
 score is KL(p_after ‖ p̂) / KL(p_after ‖ p_before), called **KL/hold**, averaged over 5 folds split by
 market cluster. Lower is better, and 1.0 means "no better than ignoring the news".
 
+> **Note on the reported numbers.** The probability-token results in the paper's table were
+> produced *before* the most recent fix to the forced-marker step, which this repository contains.
+> In the earlier runs:
+> - The probability-token prompt told the model to emit `<|prob|>` itself.
+> - The model could sample that token on its own.
+> - Generation was cut at the first `<probability>` tag anywhere, including inside the reasoning.
+>
+> So the head sometimes read a state from mid-thought, and many long reasoning rollouts were
+> clipped. The fix makes three changes:
+> - Both arms use the same prompt.
+> - `<|prob|>` is banned from sampling (`PT_BAN_MARKER=1`).
+> - The tag counts only after `</think>` (`PT_STOP_AFTER_THINK=1`).
+>
+> The text-arm cells are not affected by the fix. We submitted a full rerun of the
+> probability-token cells with the fixed code, but could not get enough cluster compute before
+> the deadline, so the table has not been updated.
+
 ## Method
 
 Two arms per model share the same prompt (`src/data/market_prompt.py`). Each prompt asks for a final
