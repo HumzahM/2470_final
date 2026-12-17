@@ -1,0 +1,157 @@
+# Shared GRPO configuration for every arm.
+#
+# Provenance rules (decision D5):
+#   spec_source      — where the value is specified. "paper C.1" wins.
+#   mirrors_upstream — the released launch script we copy flag *structure* from.
+#
+# No released upstream script matches the paper exactly: interleaved_8b.sh gets
+# max_response_length and ppo_mini_batch_size right but sets 3 epochs against
+# the paper's 5. So the paper is the specification and that script is the
+# template. Every value below carries which one it came from.
+#
+# Brief section 10 requires arms to differ in as little as possible. Anything an
+# arm overrides must appear in its own `deviations:` block so the deviation list
+# is generated, not remembered.
+
+meta:
+  spec_source: "arXiv:2512.25070v2 appendix C.1 (Training Details)"
+  mirrors_upstream: "libraries/verl/scripts/ours/postsft_retrieval/interleaved_8b.sh"
+  upstream_commit: "455e35d67e2b3e65f252cb148bdbe08ac9280706"
+  notes: >
+    Reported budget for the final 8B run: ~1,300 optimization steps,
+    ~1,000 H100-hours on 8 H100s. At 8 GPUs that is ~5.2 wall-clock days,
+    which is why pythia/slurm_grpo_8gpu.sh uses long_hopper and requeues.
+
+model:
+  # Base checkpoint for EVERY trainable arm (brief section 9). Not the released
+  # OpenForecaster-8B checkpoint: starting from their post-trained model would
+  # make this a fine-tuning comparison, not the architectural ablation.
+  path: Qwen/Qwen3-8B
+  revision: main                 # pin to a commit sha before any real run
+  spec_source: "paper 1.1 / brief 1.1"
+  tie_word_embeddings: false     # verified from the HF config; input and output
+                                 # representations of [PROB] stay independent
+
+data:
+  dataset: nikhilchandak/OpenForesight
+  train_split: train
+  val_split: validation
+  # Retrieval comes from the released `prompt` field, which already carries the
+  # top-5 passages (decision D7). The 69 GB news corpus is NOT required.
+  retrieval_source: released_prompt_field
+  retrieval_chunks_train: random_0_to_5   # subsampled from the released top-5
+  retrieval_chunks_eval: 5
+  spec_source: "paper 1.1 (random 0-5 train / 5 eval)"
+  binary_mixin:
+    dataset: metaculus_resolved
+    n_examples: 2000
+    spec_source: "paper 1.1"
+
+optim:
+  # Every value here is from appendix C.1.
+  lr: 5.0e-6
+  lr_schedule: cosine
+  warmup_steps_ratio: 0.01
+  min_lr_ratio: 0.1
+  optimizer: adamw
+  spec_source: "paper C.1"
+
+grpo:
+  adv_estimator: grpo
+  norm_adv_by_std_in_grpo: false   # mirrors interleaved_8b.sh
+  train_batch_size: 256            # paper C.1 "global batch size"
+  ppo_mini_batch_size: 64          # paper C.1
+  rollout_n: 8                     # paper C.1, K samples per prompt
+  total_epochs: 5                  # paper C.1 (NOT the script's 3)
+  expected_steps: 1300             # paper C.1, approximate
+  clip_ratio_low: 0.20
+  clip_ratio_high: 0.28
+  clip_ratio_c: 10.0
+  use_kl_loss: true
+  kl_loss_coef: 0.005
+  kl_loss_type: low_var_kl
+  temperature: 1.0
+  spec_source: "paper C.1; clip/KL values also in brief 1.1"
+
+lengths:
+  max_prompt_length: 4096
+  max_response_length: 8192
+  truncation: error                # fail loudly rather than silently truncate
+  filter_overlong_prompts: true
+  spec_source: "paper C.1"
+
+reward:
+  # The reward is shared by every arm and must stay byte-identical, or the
+  # experiment measures scoring rather than representation (brief section 5.3).
+  strategy: matcher
+  matcher_model: Qwen/Qwen3-4B-Instruct-2507
+  reward_manager: naive
+  add_correctness: true            # free-form only; upstream skips it for binary
+  # Upstream parser artifacts are reproduced faithfully for the baseline and
+  # reported both ways (decision D2). A result that survives only
+  # `upstream_quirks` is a parser artifact and must be labelled as one.
+  quirks: upstream
+  also_report_dequirked: true
+  spec_source: "verifier.py 500-640 at the pinned commit"
+
+parallelism:
+  n_gpus: 8
+  nnodes: 1
+  tensor_model_parallel_size: 1
+  fsdp_param_offload: true
+  fsdp_optimizer_offload: true
+  enable_gradient_checkpointing: true
+  use_remove_padding: true         # packed sequences; see prob_token/readout.py
+  use_dynamic_bsz: true
+  rollout_backend: vllm
+  gpu_memory_utilization: 0.5
+  spec_source: "paper C.1 (offload/checkpointing/padding-removal/dynamic bsz)"
+
+eval:
+  val_temperature: 0.6
+  val_top_p: 0.95
+  val_n: 1
+  spec_source: "mirrors interleaved_8b.sh val_kwargs"
+
+logging:
+  # Mirror the four tensors upstream logs separately so plots line up.
+  components: [rm_scores, acc_scores, extraction_scores, brier_scores]
+  # Plus the head diagnostics for the brief section 21 failure modes.
+  head_metrics: [mean_probability, probability_variance, saturated_fraction,
+                 entropy, frac_near_half, frac_at_edges, parse_failure_rate]
+  save_freq: 50
+  test_freq: 60
+
+reproducibility:
+  # Brief section 23. Recorded into run_metadata.json on every run.
+  record: [git_commit, config, model_revision, tokenizer_revision,
+           dataset_revision, dataset_hash, seed, package_env, hardware,
+           wall_time, trainable_param_count, total_tokens, checkpoint_path,
+           eval_metrics, prompt_hashes, arm_deviations]
+
+# Precision. NOT a free choice, and not the default I first assumed.
+#
+# VeRL loads the ACTOR in fp32 unless actor.fsdp_config.model_dtype is set
+# (libraries/verl/verl/workers/fsdp_workers.py:251-253), and upstream's
+# scripts/ours/nosft_retrieval/shuffled_8b.sh does not set it. So upstream
+# trained fp32 master weights with bf16 mixed-precision compute and a bf16
+# rollout, and the released checkpoint is stored fp32 to match.
+#
+# from_pretrained upcasts whatever we store, but upcasting cannot restore
+# mantissa bits a bf16 save discarded. Measured on model.embed_tokens.weight: a
+# bf16 round trip leaves 25% of parameters off by more than 0.1%. Storing an arm
+# init at bf16 would start that arm from rounded weights while the other started
+# from the exact released ones.
+#
+# So both arm inits are fp32. A bf16 run is a legitimate second experiment --
+# cheaper to stage and faster -- but it is a DEVIATION from upstream, not a
+# replication of it, and both arms would have to take it together.
+precision:
+  actor_dtype: fp32
+  rollout_dtype: bfloat16
+  spec_source: "verl fsdp_workers.py:251-253 default; upstream sets no model_dtype"
+  mirrors_upstream: "libraries/verl/scripts/ours/nosft_retrieval/shuffled_8b.sh"
+  note: >
+    Arm inits are stored fp32 so neither arm starts from bf16-rounded weights.
+    Costs 31 GB per stage instead of 16; slurm_prestage.sh keeps that off the
+    GPUs.

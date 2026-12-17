@@ -1,0 +1,14 @@
+.venv/
+upstream/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+/data
+*.parquet
+*.jsonl
+wandb/
+slurm-*.out
+*.log
+pythia/.env
+*.env

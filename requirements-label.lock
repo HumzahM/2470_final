@@ -1,0 +1,55 @@
+# Dependency set for the LABELLING stage only, deliberately separate from
+# requirements-verl.lock.
+#
+# WHY A SECOND VENV AND NOT AN UPGRADE
+# ------------------------------------
+# requirements-verl.lock pins vllm 0.8.4 and the project's measurements are
+# against that exact version:
+#
+#   job 254534  forward hooks never fire under its compiled execution
+#   job 254536  compute_logits is called exactly once per decode step, with
+#               hidden_states of shape (n_sequences, hidden_size)
+#   job 254521  Worker exposes get_model and no apply_model
+#
+# Those facts are load-bearing for the RL readout. Upgrading that stack to
+# reach a newer model would invalidate them for the sake of a filtering
+# stage, so the filtering stage gets its own environment instead.
+#
+# This is safe to isolate because scripts/review_relevance.py imports NOTHING
+# from prob_token and nothing from the patched verl. It reads a candidates
+# JSONL, calls vLLM, and writes a JSONL. It is the only job in the tree with
+# that property.
+#
+# NO FLASH-ATTN HERE. The pin in requirements-verl.lock exists because
+# verl/trainer/fsdp_sft_trainer.py imports flash_attn.bert_padding
+# unconditionally on CUDA; nothing on this path does, and vLLM brings its own
+# attention backends.
+#
+# Pinned exactly rather than floored. An unpinned install makes "which model
+# did the filter run under" unanswerable three weeks later, which is the
+# question that matters when a label set is being defended.
+# transformers is pinned INSIDE vllm's own range, not at the newest release.
+# vllm 0.33.0 declares transformers<5.21.0,>=5.16.1, so 5.22.1 is
+# unsatisfiable and uv said so after three retries:
+#
+#   because you require vllm==0.33.0, we can conclude that you require
+#   transformers>=5.16.1,<5.21.0. And because you require
+#   transformers==5.22.1, your requirements are unsatisfiable.
+#
+# 5.20.2 is the newest inside that range. gemma4 is safely within it: the
+# model's own config.json reports transformers_version 5.5.0.dev0, so the
+# architecture predates the bound by fifteen minor versions and the only
+# thing the newer release would have bought is unrelated.
+vllm==0.33.0
+transformers==5.20.2
+# ninja is a BUILD dependency vllm 0.33 needs at RUNTIME. It JIT-compiles
+# kernels inside determine_available_memory, and without the binary the
+# engine core dies on
+#
+#   FileNotFoundError: [Errno 2] No such file or directory: 'ninja'
+#
+# after a successful venv build, a successful model download and three
+# minutes of weight loading -- so the failure looks like a vLLM problem and
+# is a missing 200KB wheel. The verl lock never needed it because vllm 0.8.4
+# shipped prebuilt kernels for these cards.
+ninja==1.13.0

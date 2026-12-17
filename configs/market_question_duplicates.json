@@ -1,0 +1,299 @@
+{
+ "note": "Cross-venue duplicates, reviewed by hand (2026-12-07) from the 283 candidate pairs with title TF-IDF cosine >= 0.3 and resolution dates within 45 days. Same event, possibly a different deadline. The Kalshi copy is kept.",
+ "pairs": [
+  {
+   "kalshi": "KXSOCCERPLAYMESSI-26",
+   "polymarket": "669799",
+   "kalshi_title": "Will Lionel Messi play in the World Cup?",
+   "polymarket_title": "Will Lionel Messi play in the World Cup?"
+  },
+  {
+   "kalshi": "KXKNOXAUDIT-25",
+   "polymarket": "523911",
+   "kalshi_title": "Will DOGE audit Fort Knox before May 2025",
+   "polymarket_title": "Will DOGE audit Fort Knox before May?"
+  },
+  {
+   "kalshi": "KXVIRGINIAREDISTRICTING-26",
+   "polymarket": "1450859",
+   "kalshi_title": "Will Virginia redistricting referendum in Virginia pass?",
+   "polymarket_title": "Will the Virginia redistricting referendum pass?"
+  },
+  {
+   "kalshi": "KXWLEADERPOPE-25-POPE",
+   "polymarket": "541612",
+   "kalshi_title": "Will Trump meet with Pope Leo XIV before 2025?",
+   "polymarket_title": "Will Trump meet Pope Leo XIV before August?"
+  },
+  {
+   "kalshi": "KXGREENMAYOR-26MAY07-GREEN",
+   "polymarket": "1864306",
+   "kalshi_title": "Will Green Party win any mayorship as part of the 2026 United Kingdom local elections?",
+   "polymarket_title": "Will Green Party win a mayorship in the 2026 United Kingdom local elections?"
+  },
+  {
+   "kalshi": "KXLEAVETULSIGABBARD-25JUL",
+   "polymarket": "554009",
+   "kalshi_title": "Tulsi Gabbard out as United States Director of National Intelligence before Jul 2025?",
+   "polymarket_title": "Tulsi Gabbard out as United States Director of National Intelligence before July?"
+  },
+  {
+   "kalshi": "KXCHILE1ROUND-25",
+   "polymarket": "571950",
+   "kalshi_title": "Will a candidate win outright in Chile’s first round?",
+   "polymarket_title": "Will any presidential candidate win outright in the first round of the Chile's election?"
+  },
+  {
+   "kalshi": "KXDEPORTMAMDANI-25",
+   "polymarket": "675463",
+   "kalshi_title": "Will Zohran Mamdani be deported in 2025?",
+   "polymarket_title": "Will Zohran Mamdani be deported by December 31?"
+  },
+  {
+   "kalshi": "KXBLOCKTARIFF-26",
+   "polymarket": "536531",
+   "kalshi_title": "Will the courts block any of Trump's tariffs this year?",
+   "polymarket_title": "Will courts block Trump's tariffs before June?"
+  },
+  {
+   "kalshi": "KXLEAVECRACKERBARREL-26JAN",
+   "polymarket": "580522",
+   "kalshi_title": "Julie Felss Masino out as Cracker Barrel CEO before Jan 2026?",
+   "polymarket_title": "Julie Masino out as Cracker Barrel CEO in 2025? "
+  },
+  {
+   "kalshi": "KXCOSTARICAPRES1ROUND-26FEB01",
+   "polymarket": "1253235",
+   "kalshi_title": "Will anyone win outright in the first round of the 2026 Costa Rica Presidential election?",
+   "polymarket_title": "Will any presidential candidate win outright in the first round of Costa Rica's presidential election?"
+  },
+  {
+   "kalshi": "KXCARNEYSEAT-25",
+   "polymarket": "530495",
+   "kalshi_title": "Will Mark Carney lose their seat?",
+   "polymarket_title": "Will Mark Carney lose his seat?"
+  },
+  {
+   "kalshi": "KXMAXWELLTESTIFY-26JAN",
+   "polymarket": "563297",
+   "kalshi_title": "Will Ghislaine Maxwell testify in front of Congress in 2025?",
+   "polymarket_title": "Will Ghislaine Maxwell testify before Congress in 2025?"
+  },
+  {
+   "kalshi": "KXSYRIAELECTION-25JUL",
+   "polymarket": "515398",
+   "kalshi_title": "Will Syria hold national elections before Jul 2025?",
+   "polymarket_title": "Will Syria hold national elections before July?"
+  },
+  {
+   "kalshi": "KXBRAZILPRES1R-26OCT04",
+   "polymarket": "601920",
+   "kalshi_title": "Will anyone win outright in the first round of the 2026 Brazil Presidential election?",
+   "polymarket_title": "Will any presidential candidate win outright in the first round of the Brazil election?"
+  },
+  {
+   "kalshi": "KXDEEPSEEKR2RELEASE-25",
+   "polymarket": "520266",
+   "kalshi_title": "Will DeepSeek release R2 before May 2025?",
+   "polymarket_title": "DeepSeek R2 released before May?"
+  },
+  {
+   "kalshi": "KXH5VACCINE-26",
+   "polymarket": "516942",
+   "kalshi_title": "Will a new bird flu vaccine be approved before 2026?",
+   "polymarket_title": "Bird flu vaccine in 2025?"
+  },
+  {
+   "kalshi": "KXVONCCAN-25",
+   "polymarket": "515768",
+   "kalshi_title": "Will a no-confidence motion pass against Trudeau before Apr 2025?",
+   "polymarket_title": "Trudeau no confidence motion passes before April?"
+  },
+  {
+   "kalshi": "KXWALTZRESIGN-25",
+   "polymarket": "530428",
+   "kalshi_title": "Will Mike Waltz resign before May 1, 2025?",
+   "polymarket_title": "Mike Waltz out of Trump administration before May?"
+  },
+  {
+   "kalshi": "KXWATSONRNC",
+   "polymarket": "1710036",
+   "kalshi_title": "Will SCOTUS bar counting mail ballots received after Election Day?",
+   "polymarket_title": "SCOTUS bars counting mail ballots after election day?"
+  },
+  {
+   "kalshi": "KXPELOSICHARGE-26JAN",
+   "polymarket": "570398",
+   "kalshi_title": "Will Nancy Pelosi be charged with a crime before Jan 2026?",
+   "polymarket_title": "Nancy Pelosi federally charged in 2025?"
+  },
+  {
+   "kalshi": "KXENDORSECUOMOADAMS-25NOV04",
+   "polymarket": "555657",
+   "kalshi_title": "Will Andrew Cuomo endorse Eric Adams in 2025 NYC Mayoral Race?",
+   "polymarket_title": "Will Cuomo endorse Eric Adams?"
+  },
+  {
+   "kalshi": "KXPUBLICKHAMENI-25AUG",
+   "polymarket": "554007",
+   "kalshi_title": "Will Ali Khamenei be seen in public before Aug 2025?",
+   "polymarket_title": "Khamenei seen in public before July?"
+  },
+  {
+   "kalshi": "KXLORDMILES-25",
+   "polymarket": "560187",
+   "kalshi_title": "Will Lord Miles complete his 40-day fast?",
+   "polymarket_title": "Lord Miles completes 40-day water fast in the desert?"
+  },
+  {
+   "kalshi": "KXLEAVEBIER-26JAN01",
+   "polymarket": "636192",
+   "kalshi_title": "Will Nikita Bier leave X before Jan 1, 2026?",
+   "polymarket_title": "Nikita Bier out as Head of Product at X by December 31?"
+  },
+  {
+   "kalshi": "KXLARGETARIFF",
+   "polymarket": "513304",
+   "kalshi_title": "Will Trump become President and impose large tariffs in his first year?",
+   "polymarket_title": "Will Trump impose large tariffs in his first 6 months? "
+  },
+  {
+   "kalshi": "KXDOGEDIV-25",
+   "polymarket": "524101",
+   "kalshi_title": "Will a DOGE dividend be issued in 2025?",
+   "polymarket_title": "Will Trump create a DOGE dividend in 2025? "
+  },
+  {
+   "kalshi": "KXSPECIALPROSECUTOREPSTEIN-25",
+   "polymarket": "564444",
+   "kalshi_title": "Will Trump appoint a special prosecutor to investigate Epstein Case in 2025?",
+   "polymarket_title": "Trump appoints special prosecutor for Epstein case by July 31?"
+  },
+  {
+   "kalshi": "KXSPOTIFYSONGTAYLORSWIFT-25-TAY",
+   "polymarket": "576068",
+   "kalshi_title": "Will Taylor Swift release a song before October 11, 2025?",
+   "polymarket_title": "Will Taylor Swift release a new original song by August 31?"
+  },
+  {
+   "kalshi": "KXEPSTEINBILL-26JAN01",
+   "polymarket": "585581",
+   "kalshi_title": "House passes bill to release Epstein files this year?",
+   "polymarket_title": "House passes Epstein disclosure bill/resolution in 2025?"
+  },
+  {
+   "kalshi": "KXGOVCARESIGN-25",
+   "polymarket": "518007",
+   "kalshi_title": "Will Gavin Newsom resign before Mar 1, 2025?",
+   "polymarket_title": "Gavin Newsom out as Governor before April?"
+  },
+  {
+   "kalshi": "KXTRUMPBBC-26",
+   "polymarket": "675436",
+   "kalshi_title": "Will Donald Trump sue British Broadcasting Corporation (BBC) before 2026?",
+   "polymarket_title": "Will Trump sue the BBC?"
+  },
+  {
+   "kalshi": "KXHILLARYCONTEMPT-26MAR01",
+   "polymarket": "1236839",
+   "kalshi_title": "Will a resolution finding Hillary Clinton in contempt of Congress pass the House before Mar 1, 2026?",
+   "polymarket_title": "Will Bill or Hillary Clinton be held in contempt of Congress by Feb 28?"
+  },
+  {
+   "kalshi": "KXLAMAYORRESIGN-25",
+   "polymarket": "517963",
+   "kalshi_title": "Will Karen Bass resign before Mar 1, 2025?",
+   "polymarket_title": "Karen Bass out as Mayor of LA before April?"
+  },
+  {
+   "kalshi": "KXARODGRETIRE-26",
+   "polymarket": "904739",
+   "kalshi_title": "Will Aaron Rodgers announce their retirement in 2026?",
+   "polymarket_title": "Will Aaron Rodgers retire before next season?"
+  },
+  {
+   "kalshi": "KXJFKFILES-26",
+   "polymarket": "511509",
+   "kalshi_title": "Will Trump releases more JFK files?",
+   "polymarket_title": "Trump declassifies JFK files in first 100 days?"
+  },
+  {
+   "kalshi": "KXTAIWANREF-26",
+   "polymarket": "575001",
+   "kalshi_title": "Will Taiwanese referendum on the operation of the Maanshan Nuclear Power Plant's second reactor in Taiwan pass?",
+   "polymarket_title": "Will the 2025 Taiwanese referendum pass?"
+  },
+  {
+   "kalshi": "KXCANADAELECT-25APR",
+   "polymarket": "515770",
+   "kalshi_title": "Will a Canadian election be called before Apr 2025",
+   "polymarket_title": "Canada election called before April?"
+  },
+  {
+   "kalshi": "KXBILLCONTEMPT-26MAR01",
+   "polymarket": "1236839",
+   "kalshi_title": "Will a resolution finding Bill Clinton in contempt of Congress pass the House before Mar 1, 2026?",
+   "polymarket_title": "Will Bill or Hillary Clinton be held in contempt of Congress by Feb 28?"
+  },
+  {
+   "kalshi": "KXEPSTEINBILL-26JAN01",
+   "polymarket": "680663",
+   "kalshi_title": "House passes bill to release Epstein files this year?",
+   "polymarket_title": "Congress passes Epstein disclosure bill/resolution in 2025?"
+  },
+  {
+   "kalshi": "KXCOLOMBIAPRES1R-26MAY31",
+   "polymarket": "569454",
+   "kalshi_title": "Will anyone win the 2026 Colombian presidential election in the first round?",
+   "polymarket_title": "Will any presidential candidate win outright in the first round of the Colombia's election?"
+  },
+  {
+   "kalshi": "KXDEPORTMUSK-25",
+   "polymarket": "558458",
+   "kalshi_title": "Will Elon Musk be deported in 2025?",
+   "polymarket_title": "Will Trump deport Elon Musk in 2025?"
+  },
+  {
+   "kalshi": "KXXIVISITUSA-26JAN01",
+   "polymarket": "604484",
+   "kalshi_title": "Will Xi Jinping visit the United States before Jan 1, 2026?",
+   "polymarket_title": "Will Xi visit the US by December 31?"
+  },
+  {
+   "kalshi": "KXPUBLICBIDEN-25OCT",
+   "polymarket": "590958",
+   "kalshi_title": "Will Joe Biden be seen in public before Oct 2025?",
+   "polymarket_title": "Will Joe Biden make an appearance by September 15?"
+  },
+  {
+   "kalshi": "KXCHANCELEAVE-26",
+   "polymarket": "676354",
+   "kalshi_title": "UK Chancellor out before 2026?",
+   "polymarket_title": "Rachel Reeves out as Chancellor of the Exchequer by December 31?"
+  },
+  {
+   "kalshi": "KXPUBLICBIDEN-25OCT",
+   "polymarket": "618611",
+   "kalshi_title": "Will Joe Biden be seen in public before Oct 2025?",
+   "polymarket_title": "Will Joe Biden make an appearance by October 15?"
+  },
+  {
+   "kalshi": "KXPAYROLLCANCEL-25",
+   "polymarket": "575264",
+   "kalshi_title": "Will BLS payrolls data be discontinued in 2025?",
+   "polymarket_title": "Will BLS stop reporting payroll data this year?"
+  },
+  {
+   "kalshi": "KXTARIFFSEMI-25-DEC31",
+   "polymarket": "645017",
+   "kalshi_title": "Will tariffs on semiconductors come into effect before Dec 2025?",
+   "polymarket_title": "Trump imposes tariff on semiconductors by December 31?"
+  },
+  {
+   "kalshi": "KXDEMVASWEEP-25NOV04",
+   "polymarket": "607606",
+   "kalshi_title": "Will Democrats sweep all three Virginia statewide elections?",
+   "polymarket_title": "Democratic sweep?"
+  }
+ ]
+}

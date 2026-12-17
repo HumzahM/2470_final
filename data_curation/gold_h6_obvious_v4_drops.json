@@ -1,0 +1,891 @@
+{
+ "c0017693417@2026-05-19T15:00:11Z@6": {
+  "headline": "UPDATE 1-Trump to make endorsement in Texas U.S. Senate Republican primary",
+  "note": "'Trump to make an endorsement' never says whom; the body names both candidates",
+  "question": "Will Ken Paxton win the 2026 Texas Republican Primary?",
+  "reason": "subject-not-named",
+  "row": 66
+ },
+ "c0189399878@2026-02-28T08:30:46Z@6": {
+  "headline": "WIZZ AIR: AIRLINE IS SUSPENDING ALL FLIGHTS TO AND FROM ISRAEL, DUBAI, ABU DHABI AND AMMAN WITH IMMEDIATE EFFECT UNTIL 7 MARCH",
+  "note": "airlines suspending all regional flights is escalation, which should RAISE a strike market",
+  "question": "Will Israel strike Gaza on March 6, 2026?",
+  "reason": "anti-intuitive",
+  "row": 431
+ },
+ "c0314135967@2025-09-26T03:50:05Z@6": {
+  "headline": "Newscasts - Thunberg: 'I'm not scared of Israel' as flotilla sails to Gaza",
+  "note": "the flotilla sailing says nothing about whether Israel raids it",
+  "question": "Will Israel not raid Gaza aid flotilla by September 30 ET?",
+  "reason": "not-derivable",
+  "row": 373
+ },
+ "c0352525502@2025-05-17T15:30:07Z@6": {
+  "headline": "MCLAREN'S OSCAR PIASTRI ON POLE FOR EMILIA-ROMAGNA FORMULA ONE GRAND PRIX AT IMOLA",
+  "note": "pole at Imola is the Emilia-Romagna GP, not the Italian GP the market asks about",
+  "question": "Will Oscar Piastri win the 2025 Italian Grand Prix?",
+  "reason": "not-the-event",
+  "row": 202
+ },
+ "c0421849481@2025-06-25T02:40:08Z@6": {
+  "headline": "FORMER NEW YORK GOVERNOR ANDREW CUOMO CONCEDES DEMOCRATIC NEW YORK CITY MAYORAL CONTEST TO STATE LAWMAKER ZOHRAN MAMDANI",
+  "note": "conceding the contest is ambiguous for a SECOND-PLACE market",
+  "question": "Will Andrew Cuomo win second place in the 2025 NYC mayoral election?",
+  "reason": "ambiguous-question",
+  "row": 259
+ },
+ "c0475447224@2026-01-24T03:40:12Z@6": {
+  "headline": "CORRECTED-Tennis-Play suspended at Australian Open due to extreme heat",
+  "note": "play suspended for heat says nothing about who wins the tournament",
+  "question": "Will Carlos Alcaraz win the 2026 Australian Open?",
+  "reason": "not-derivable",
+  "row": 375
+ },
+ "c0521950241@2025-05-17T15:30:07Z@6": {
+  "headline": "MCLAREN'S OSCAR PIASTRI ON POLE FOR EMILIA-ROMAGNA FORMULA ONE GRAND PRIX AT IMOLA",
+  "note": "pole at Imola is the Emilia-Romagna GP, not the Italian GP",
+  "question": "Will Lando Norris win the 2025 Italian Grand Prix?",
+  "reason": "not-the-event",
+  "row": 235
+ },
+ "c0619039971@2026-02-15T18:40:18Z@6": {
+  "headline": "UPDATE 1-Olympics-Ice hockey-Canada wallop France to close group stage",
+  "note": "Canada's group-stage seeding does not bear on a US silver medal",
+  "question": "Will United States win the Men's Ice Hockey silver medal at the 2026 Winter Olympics?",
+  "reason": "not-derivable",
+  "row": 345
+ },
+ "c0619039971@2026-02-15T19:50:20Z@6": {
+  "headline": "Olympics-Ice hockey-Canada showcase depth and talent to reinforce gold medal credentials",
+  "note": "Canada reinforcing GOLD credentials should raise a US SILVER market, not cut it",
+  "question": "Will United States win the Men's Ice Hockey silver medal at the 2026 Winter Olympics?",
+  "reason": "anti-intuitive",
+  "row": 383
+ },
+ "c0631722885@2025-11-25T10:30:11Z@6": {
+  "headline": "EMERGING MARKETS-EM assets edge higher with focus on US rate cut hopes, Ukraine peace deal",
+  "note": "market commentary on peace-talk sentiment, not an agreement",
+  "question": "Ukraine agrees to US-approved peace plan by Thursday?",
+  "reason": "weak-inference",
+  "row": 103
+ },
+ "c0631722885@2025-11-25T13:40:08Z@6": {
+  "headline": "German foreign minister: onus is on Putin to get peace in Ukraine",
+  "note": "'the onus is on Putin' entails nothing about Ukraine agreeing by Thursday",
+  "question": "Ukraine agrees to US-approved peace plan by Thursday?",
+  "reason": "weak-inference",
+  "row": 130
+ },
+ "c0636950397@2025-01-30T15:00:04Z@6": {
+  "headline": "TRUMP INTELLIGENCE DIRECTOR NOMINEE GABBARD APPEARS IN FRONT OF US SENATE INTELLIGENCE COMMITTEE FOR NOMINATION HEARING",
+  "note": "a nomination hearing being held is not directional for one senator's vote",
+  "question": "Will Susan Collins vote to confirm Tulsi Gabbard Jr. as Director of National Intelligence?",
+  "reason": "weak-inference",
+  "row": 289
+ },
+ "c0644717098@2025-06-30T21:10:07Z@6": {
+  "headline": "UPDATE 1-Soccer-Fluminense shock Inter 2-0 to reach Club World Cup quarter-finals",
+  "note": "Fluminense beating Inter; Man City unmentioned",
+  "question": "Will Man City win the FIFA Club World Cup?",
+  "reason": "subject-not-named",
+  "row": 335
+ },
+ "c0644717098@2025-07-01T00:00:08Z@6": {
+  "headline": "Soccer-Fluminense's Silva savours double celebration after beating Inter at Club World Cup",
+  "note": "Fluminense beating Inter; Man City unmentioned in headline or body",
+  "question": "Will Man City win the FIFA Club World Cup?",
+  "reason": "subject-not-named",
+  "row": 96
+ },
+ "c0669964385@2025-12-17T16:00:12Z@6": {
+  "headline": "GOOGLE: EXPANDING THE GEMINI 3 MODEL FAMILY WITH GEMINI 3 FLASH- BLOG",
+  "note": "Gemini 3 Flash is the cheap tier, not evidence of a second-best frontier model",
+  "question": "Will Google have the second-best AI model at the end of January 2026?",
+  "reason": "weak-inference",
+  "row": 297
+ },
+ "c0669964385@2026-03-03T16:30:29Z@6": {
+  "headline": "GOOGLE: INTRODUCING GEMINI 3.1 FLASH-LITE, OUR FASTEST AND MOST COST-EFFICIENT GEMINI 3 SERIES MODEL - BLOG",
+  "note": "Flash-Lite is the cheap tier, not evidence of a second-best frontier model",
+  "question": "Will Google have the second-best AI model at the end of March 2026?",
+  "reason": "weak-inference",
+  "row": 434
+ },
+ "c0782512581@2026-04-28T11:20:05Z@6": {
+  "headline": "Brazil's Lula and Flavio Bolsonaro are neck and neck in presidential runoff, poll finds",
+  "note": "a margin market ('by less than 5%') that the bucket regex missed",
+  "question": "Will Luiz In\u00e1cio Lula da Silva win the first round of the 2026 Brazilian presidential election by less than 5%?",
+  "reason": "margin-question",
+  "row": 337
+ },
+ "c0783406745@2025-01-30T14:00:04Z@6": {
+  "headline": "Newscasts - Trump's FBI nominee Patel to appear before Senate committee",
+  "note": "a hearing being scheduled is not directional for one senator's vote",
+  "question": "Will Lisa Murkowski vote to confirm Kash Patel as FBI Director?",
+  "reason": "weak-inference",
+  "row": 253
+ },
+ "c0810563866@2026-05-12T20:00:12Z@6": {
+  "headline": "NBA-Last dance or another year? LeBron enters offseason with uncertainty",
+  "note": "'enters offseason with uncertainty' entails nothing about the Knicks",
+  "question": "Will LeBron James play for the New York Knicks in 2026-27?",
+  "reason": "weak-inference",
+  "row": 212
+ },
+ "c0904223878@2026-05-05T19:10:05Z@6": {
+  "headline": "UPDATE 1-Musk wanted $80 billion to colonize Mars, OpenAI president testifies at trial",
+  "note": "trial testimony about Mars funding; the settlement outcome is not in the article",
+  "question": "Elon Musk wins $10b+ settlement against Altman/OpenAI?",
+  "reason": "not-derivable",
+  "row": 133
+ },
+ "c0967357059@2025-12-05T16:30:11Z@6": {
+  "headline": "BRAZIL'S CENTRAL BANK LIKELY TO MAKE JANUARY MONETARY POLICY DECISION WITH ONLY 7 OF 9 SEATS FILLED ON RATE-SETTING COMMITTEE, SOURCES SAY",
+  "note": "two unfilled committee seats entail no direction for the rate decision",
+  "question": "Will the Bank of Brazil lower the Selic rate after January 2026 meeting?",
+  "reason": "not-derivable",
+  "row": 112
+ },
+ "c1407020923@2026-05-19T17:20:05Z@6": {
+  "headline": "GOOGLE DEBUTS GEMINI 3.5 MODEL FAMILY, STARTING WITH GEMINI 3.5 FLASH - CONFERENCE",
+  "note": "debuting Gemini 3.5 Flash, the small model, does not establish the best math model",
+  "question": "Will Google have the best Math AI model at the end of May 2026?",
+  "reason": "weak-inference",
+  "row": 16
+ },
+ "c1466697570@2025-03-26T11:50:05Z@6": {
+  "headline": "UPDATE 1-EU says 'unconditional withdrawal' of Russia from Ukraine is a precondition to amend sanctions",
+  "note": "the precondition is for EU sanctions; the market asks about US sanctions",
+  "question": "US lifts Russia sanctions before April?",
+  "reason": "subject-not-named",
+  "row": 407
+ },
+ "c1584885352@2026-04-09T18:20:58Z@6": {
+  "headline": "ICE canola futures rise as Iran ceasefire stumbles",
+  "note": "the ceasefire 'stumbling' should lower the chance it is extended, not raise it",
+  "question": "US x Iran ceasefire extended by April 21, 2026?",
+  "reason": "anti-intuitive",
+  "row": 126
+ },
+ "c1584885352@2026-04-10T17:20:55Z@6": {
+  "headline": "PAKISTAN PM SHARIF ON US-IRAN TALKS: THIS PHASE OF TALKS IS A MAKE OR BREAK TO SEEK A PERMENANT CEASEFIRE",
+  "note": "'make or break' is explicitly two-sided",
+  "question": "US x Iran ceasefire extended by April 21, 2026?",
+  "reason": "weak-inference",
+  "row": 303
+ },
+ "c1744198101@2026-01-28T19:40:14Z@6": {
+  "headline": "POWELL: DECLINES TO COMMENT ON WORKING WITH A NEW CHAIR",
+  "note": "Powell declining to comment is not directional for the announcement timing",
+  "question": "Will Donald Trump not announce a new nominee for Chair of the Federal Reserve before February 2026?",
+  "reason": "weak-inference",
+  "row": 426
+ },
+ "c1801259190@2026-02-06T11:40:16Z@6": {
+  "headline": "UPDATE 1-Norway set to probe Epstein revelations as scandal reverberates round Europe",
+  "note": "a Norwegian inquiry is not the release of a specific numbered data set",
+  "question": "Will Epstein Data Set 13 be released by February 28?",
+  "reason": "weak-inference",
+  "row": 363
+ },
+ "c1810201630@2025-10-29T13:30:19Z@6": {
+  "headline": "US STOCKS SNAPSHOT-Wall St opens at near records levels as Nvidia hits $5 trillion; Fed cut in sight",
+  "note": "'Fed cut in sight' does not pick out the cut-cut-PAUSE path specifically",
+  "question": "Will the Fed Cut\u2013Cut\u2013Pause in 2025?",
+  "reason": "weak-inference",
+  "row": 190
+ },
+ "c1810201630@2025-10-29T17:20:07Z@6": {
+  "headline": "UPDATE 2-European shares pause at highs after earnings; US Fed rate decision in focus",
+  "note": "'European shares pause ahead of the Fed decision' is not directional for a specific rate path",
+  "question": "Will the Fed Cut\u2013Cut\u2013Pause in 2025?",
+  "reason": "weak-inference",
+  "row": 174
+ },
+ "c1895092711@2026-01-20T12:40:16Z@6": {
+  "headline": "EU to hold its ground on Greenland, tariffs would undermine prosperity, Kallas says",
+  "note": "EU resolve on Greenland is not directional for whether the tariffs take effect",
+  "question": "Will Trump\u2019s Greenland Tariffs go into effect for Denmark by Feburary 1?",
+  "reason": "weak-inference",
+  "row": 295
+ },
+ "c1938918750@2025-04-20T18:20:06Z@6": {
+  "headline": "OSCAR PIASTRI WINS THE SAUDI ARABIAN FORMULA ONE GRAND PRIX FOR MCLAREN",
+  "note": "constructor standings cannot be derived from one race winner",
+  "question": "Will Mercedes have the second-highest Constructor score at the Saudi Arabian GP?",
+  "reason": "needs-domain-knowledge",
+  "row": 33
+ },
+ "c1981040795@2026-02-09T01:50:18Z@6": {
+  "headline": "CORRECTED-UPDATE 1-NFL-Bad Bunny turns Super Bowl halftime into Puerto Rican love letter with a Lady Gaga surprise",
+  "note": "the article names Bad Bunny and Lady Gaga, not Cardi B",
+  "question": "Will Cardi B perform during the Super Bowl LX halftime show?",
+  "reason": "not-derivable",
+  "row": 61
+ },
+ "c2069983197@2026-05-30T15:50:18Z@6": {
+  "headline": "Ice Hockey-Switzerland through to world championship final after 6-0 win over Norway",
+  "note": "the body says the finalist will be 'either Canada or Finland', so Canada's elimination is not in this article",
+  "question": "Will Canada win the 2026 IIHF World Championship?",
+  "reason": "not-derivable",
+  "row": 56
+ },
+ "c2076247423@2026-01-20T13:40:13Z@6": {
+  "headline": "DAVOS-U.S. TREASURY'S BESSENT: VERY UNLIKELY SUPREME COURT WILL STRIKE DOWN THE PRESIDENT'S SIGNATURE ECONOMIC POLICY",
+  "note": "'unlikely to strike down' is about the ruling's content, not whether one lands by Jan 31",
+  "question": "Will the Supreme Court rule on Trump's tarriffs by January 31?",
+  "reason": "not-derivable",
+  "row": 25
+ },
+ "c2143764447@2026-05-06T05:00:04Z@6": {
+  "headline": "INDIA BONDS-India bonds rise as oil eases on hopes of US-Iran peace deal",
+  "note": "bond-market sentiment 'on hopes of' a deal, with no development named (cf. row 131, which names a reported plan)",
+  "question": "US x Iran permanent peace deal by May 15, 2026?",
+  "reason": "weak-inference",
+  "row": 239
+ },
+ "c2167706213@2025-04-19T14:40:06Z@6": {
+  "headline": "Motor racing-Norris pips Piastri in final Saudi GP practice",
+  "note": "Norris topping final practice should not RAISE Piastri's win market (and it cut Norris's own, row 60)",
+  "question": "Will Oscar Piastri win the 2025 Saudi Arabian Grand Prix?",
+  "reason": "anti-intuitive",
+  "row": 371
+ },
+ "c2187190224@2026-05-19T15:00:07Z@6": {
+  "headline": "UPDATE 1-Trump to make endorsement in Texas U.S. Senate Republican primary",
+  "note": "same article; the endorsee is unnamed",
+  "question": "Will John Cornyn win the 2026 Texas Republican Primary?",
+  "reason": "subject-not-named",
+  "row": 69
+ },
+ "c2376992484@2026-05-08T13:00:05Z@6": {
+  "headline": "US rate futures see lower hike chances, higher odds of Fed pause",
+  "note": "'higher odds of a Fed pause' should raise a pause-pause-pause market, not cut it",
+  "question": "Will the Fed Pause\u2013Pause\u2013Pause in the next three decisions (Jun\u2013Jul\u2013Sep)?",
+  "reason": "anti-intuitive",
+  "row": 209
+ },
+ "c2433253479@2025-03-04T13:20:05Z@6": {
+  "headline": "WRAPUP 8-Ukraine can hold out on frontline, Kyiv says after Trump's military aid pause",
+  "note": "an aid pause pressures Kyiv only through a chain of steps, not unmistakably",
+  "question": "Will Ukraine agree to pay back U.S. aid before July?",
+  "reason": "weak-inference",
+  "row": 179
+ },
+ "c2437743158@2026-05-31T16:30:23Z@6": {
+  "headline": "Ice hockey-Norway stun Canada to win sensational bronze at world championship",
+  "note": "Norway winning bronze says nothing about whether Switzerland won the final",
+  "question": "Will Switzerland win the 2026 IIHF World Championship?",
+  "reason": "not-derivable",
+  "row": 28
+ },
+ "c2456285936@2026-01-21T12:40:10Z@6": {
+  "headline": "Newscasts - Von der Leyen: Threats of new US tariffs over Greenland 'simply wrong'",
+  "note": "EU pushback on the tariff threat is not directional for whether it takes effect",
+  "question": "Will Trump\u2019s Greenland Tariffs go into effect for France by Feburary 1?",
+  "reason": "weak-inference",
+  "row": 412
+ },
+ "c2515928342@2025-02-02T07:10:04Z@6": {
+  "headline": "Newscasts - Trump's FBI nominee Patel to appear before Senate committee 1",
+  "note": "a hearing being scheduled is not directional for one senator's vote",
+  "question": "Will Mitch McConnell vote to confirm Kash Patel as FBI Director?",
+  "reason": "weak-inference",
+  "row": 396
+ },
+ "c2647655449@2025-04-19T14:40:06Z@6": {
+  "headline": "Motor racing-Norris pips Piastri in final Saudi GP practice",
+  "note": "winning final practice should raise, not crush, his odds",
+  "question": "Will Lando Norris win the 2025 Saudi Arabian Grand Prix?",
+  "reason": "anti-intuitive",
+  "row": 60
+ },
+ "c2695315552@2026-01-14T14:30:17Z@6": {
+  "headline": "Newscasts - Iran warns neighbors it could hit US bases if Washington strikes",
+  "note": "the same warning raised 'US strikes Iran' (row 173) but this market fell on it",
+  "question": "Israel strikes Iran by January 31, 2026?",
+  "reason": "anti-intuitive",
+  "row": 315
+ },
+ "c3275043999@2025-11-06T08:50:05Z@6": {
+  "headline": "UPDATE 1-Hezbollah says Lebanon is bound by ceasefire but rejects negotiations with Israel",
+  "note": "'bound by the ceasefire' and 'right to resist' point opposite ways in the same statement",
+  "question": "Hezbollah strike on Israel by December 31?",
+  "reason": "weak-inference",
+  "row": 326
+ },
+ "c3531623303@2025-05-09T15:40:07Z@6": {
+  "headline": "UPDATE 1-Measles cases in Texas rise by 7 to 709, state health department says",
+  "note": "the body reports the outbreak SLOWING (cases unchanged in the epicentre), against the move",
+  "question": "1,200+ Measles cases in U.S. before June?",
+  "reason": "weak-inference",
+  "row": 158
+ },
+ "c3716893108@2026-05-07T06:50:05Z@6": {
+  "headline": "ROI-UK\u2019s Labour party should take one lesson from Trump: Mike Peacock",
+  "note": "an opinion column about Labour's bond-market strategy says nothing about council seats",
+  "question": "Will the Labour Party win the second-most council seat elections in the 2026 United Kingdom local elections?",
+  "reason": "not-derivable",
+  "row": 194
+ },
+ "c3737529029@2025-08-11T14:20:09Z@6": {
+  "headline": "FOREX-Dollar firms ahead of US inflation report, US-China tariff deadline",
+  "note": "'traders expect an extension of the truce'; an extension is not the agreement asked about",
+  "question": "US-China tariff agreement before 90 day deadline?",
+  "reason": "weak-inference",
+  "row": 381
+ },
+ "c3796286452@2025-01-03T00:00:04Z@6": {
+  "headline": "SOUTH KOREA PRESIDENT YOON'S LAWYER SAYS EXECUTION OF INVALID ARREST WARRANT IS UNLAWFUL, WILL TAKE LEGAL MEASURE - YONHAP",
+  "note": "a defence lawyer contesting a warrant is not directional for removal from office",
+  "question": "Yoon out as president of South Korea before April?",
+  "reason": "weak-inference",
+  "row": 319
+ },
+ "c3796286452@2025-03-24T02:50:05Z@6": {
+  "headline": "South Korea acting president Han aims to safeguard national interest amid trade war",
+  "note": "the acting president's reinstatement is not directional for the suspended president's removal",
+  "question": "Yoon out as president of South Korea before April?",
+  "reason": "weak-inference",
+  "row": 350
+ },
+ "c3839831324@2025-01-30T14:00:04Z@6": {
+  "headline": "Newscasts - Trump's FBI nominee Patel to appear before Senate committee",
+  "note": "a hearing being scheduled is not directional for one senator's vote",
+  "question": "Will Susan Collins vote to confirm Kash Patel as FBI Director?",
+  "reason": "weak-inference",
+  "row": 154
+ },
+ "c3839831324@2025-01-30T16:30:04Z@6": {
+  "headline": "FBI DIRECTOR NOMINEE PATEL SAYS \"THERE WILL BE NO POLITICIZATION AT THE FBI\"",
+  "note": "a nominee's own reassurance is not directional for one senator's vote",
+  "question": "Will Susan Collins vote to confirm Kash Patel as FBI Director?",
+  "reason": "weak-inference",
+  "row": 164
+ },
+ "c3995490833@2025-12-07T09:50:08Z@6": {
+  "headline": "Bucharest votes in mayoral race that could hand far right a first EU capital",
+  "note": "same ballot-day preview; no second-place finisher named",
+  "question": "Will Ciprian Ciucu finish second in the 2025 Bucharest mayoral by-election?",
+  "reason": "not-derivable",
+  "row": 188
+ },
+ "c4128885258@2026-05-08T18:50:07Z@6": {
+  "headline": "Kremlin says it has agreed to Trump's proposal on 3-day ceasefire with Ukraine",
+  "note": "the Kremlin accepting a 3-day truce should not cut the chance Ukraine signs a framework",
+  "question": "Ukraine officially agrees to a US backed ceasefire framework by June 30?",
+  "reason": "anti-intuitive",
+  "row": 385
+ },
+ "c4153185218@2025-06-13T16:10:08Z@6": {
+  "headline": "ANALYSIS-OPEC+ would struggle to cover major Iranian oil supply disruption",
+  "note": "an analysis of OPEC spare capacity is not evidence Israel will strike Iranian oil",
+  "question": "Israel strikes Iranian oil in June?",
+  "reason": "weak-inference",
+  "row": 220
+ },
+ "c4158599056@2025-05-05T14:50:05Z@6": {
+  "headline": "UPDATE 4-Jury questioning underway in Sean 'Diddy' Combs' sex trafficking trial",
+  "note": "jury questioning getting underway says nothing about the verdict",
+  "question": "Diddy found guilty of sex trafficking?",
+  "reason": "not-derivable",
+  "row": 43
+ },
+ "c4213068835@2025-06-19T10:30:08Z@6": {
+  "headline": "'Very bad decision' if Hezbollah joins Iran-Israel war, says US official",
+  "note": "warning Hezbollah off the war is not directional for an Israel-Iran ceasefire",
+  "question": "Israel x Iran ceasefire before July 15?",
+  "reason": "weak-inference",
+  "row": 357
+ },
+ "c4213068835@2025-06-19T10:40:07Z@6": {
+  "headline": "RUSSIA REPEATS WARNING TO U.S. NOT TO GET MILITARILY INVOLVED IN ISRAEL-IRAN SITUATION",
+  "note": "a Russian warning to the US is not directional for an Israel-Iran ceasefire",
+  "question": "Israel x Iran ceasefire before July 15?",
+  "reason": "weak-inference",
+  "row": 400
+ },
+ "c4262697356@2025-04-12T15:20:05Z@6": {
+  "headline": "Golf-Rose, DeChambeau and McIlroy headline star-studded Masters third round",
+  "note": "a third-round preview naming three contenders is not unmistakable for one of them",
+  "question": "Will Rory McIlroy win The 2025 Masters?",
+  "reason": "weak-inference",
+  "row": 162
+ },
+ "c4302807352@2025-05-24T15:10:07Z@6": {
+  "headline": "LANDO NORRIS PUTS MCLAREN ON POLE POSITION FOR THE MONACO GRAND PRIX",
+  "note": "constructor standings from one pole position",
+  "question": "Will Ferrari have the second highest Constructor score at the 2025 Monaco Grand Prix?",
+  "reason": "needs-domain-knowledge",
+  "row": 83
+ },
+ "c4319986040@2025-12-07T09:50:10Z@6": {
+  "headline": "Bucharest votes in mayoral race that could hand far right a first EU capital",
+  "note": "'could hand far right a first EU capital' names no second-place finisher",
+  "question": "Will Anca Alexandrescu finish second in the 2025 Bucharest mayoral by-election?",
+  "reason": "not-derivable",
+  "row": 137
+ },
+ "c4361848320@2025-10-13T11:50:03Z@6": {
+  "headline": "TRUMP: I HOPE EVERYONE OF THE COUTNRIES THAT WERE SEEKING THE ACCORDS JOIN QUICKLY",
+  "note": "a generic hope that countries join; Oman unmentioned",
+  "question": "Will Oman join the Abraham Accords in 2025?",
+  "reason": "subject-not-named",
+  "row": 178
+ },
+ "c4374208937@2026-04-10T20:30:48Z@6": {
+  "headline": "UPDATE 3-Golf-Rose grabs Masters clubhouse lead, McIlroy starts hot",
+  "note": "Rose holds the clubhouse lead; 'McIlroy starts hot' is mixed evidence, not unmistakable",
+  "question": "Will Rory McIlroy win the 2026 Masters tournament?",
+  "reason": "weak-inference",
+  "row": 47
+ },
+ "c4666749169@2025-07-22T22:50:09Z@6": {
+  "headline": "Japan PM Ishiba to decide his future after assessing tariff talks progress, Yomiuri says",
+  "note": "Ishiba deciding his future after assessing talks does not entail an agreement was reached",
+  "question": "Will Trump agree to a tariff agreement with Japan in July?",
+  "reason": "not-the-event",
+  "row": 4
+ },
+ "c4949636644@2026-04-05T12:10:42Z@6": {
+  "headline": "WRAPUP 5-US snatches airman from Iran as Trump, Israel ratchet up pressure",
+  "note": "a rescue raid and 'Israel awaits go-ahead to hit energy facilities' should not cut a ground-operation market",
+  "question": "Will Israel launch a ground operation in Iran by May 31, 2026?",
+  "reason": "anti-intuitive",
+  "row": 286
+ },
+ "c5018907686@2026-02-28T12:20:31Z@6": {
+  "headline": "Russia's Lavrov condemns strikes on Iran in call with Iranian minister",
+  "note": "Lavrov condemning the strikes is not directional for regime survival",
+  "question": "Will the Iranian regime survive U.S. military strikes?",
+  "reason": "weak-inference",
+  "row": 257
+ },
+ "c5018907686@2026-02-28T16:20:33Z@6": {
+  "headline": "GERMANY'S MERZ: GERMANY HAS NOT PARTICIPATED IN US, ISRAELI STRIKES AGAINST IRANIAN TARGETS",
+  "note": "Germany's non-participation is not directional for regime survival",
+  "question": "Will the Iranian regime survive U.S. military strikes?",
+  "reason": "weak-inference",
+  "row": 258
+ },
+ "c5049791758@2025-08-26T23:40:42Z@6": {
+  "headline": "Starship da SpaceX decola em teste crucial para superar contratempos do passado",
+  "note": "a launch test is not full reusability, and the article is Portuguese with no body",
+  "question": "SpaceX Starship fully reusable in 2025?",
+  "reason": "weak-inference",
+  "row": 305
+ },
+ "c5120161710@2026-04-28T11:20:05Z@6": {
+  "headline": "Brazil's Lula and Flavio Bolsonaro are neck and neck in presidential runoff, poll finds",
+  "note": "a margin market ('by at least 10%') that the bucket regex missed, and a neck-and-neck poll contradicts a 10-point win",
+  "question": "Will Fl\u00e1vio Bolsonaro win the first round of the 2026 Brazilian presidential election by at least 10%?",
+  "reason": "margin-question",
+  "row": 102
+ },
+ "c5183644807@2026-05-22T04:40:05Z@6": {
+  "headline": "ANTHROPIC: HAVE IDENTIFIED ISSUE RESULTING IN ELEVATED ERROR RATES, PRIMARILY ON CLAUDE OPUS 4.7 AND SONNET 4.6.",
+  "note": "an elevated-error-rate incident is not a model-ranking change",
+  "question": "Will Anthropic have the third best AI model at the end of May 2026?",
+  "reason": "weak-inference",
+  "row": 200
+ },
+ "c5241196163@2026-05-15T18:30:07Z@6": {
+  "headline": "EXCLUSIVE-SPACEX TO PRICE INITIAL PUBLIC OFFERING AS EARLY AS JUNE 11, SET TO LIST SHARES ON JUNE 12, SOURCES SAY",
+  "note": "the article prices the IPO; Goldman's underwriting role is unmentioned",
+  "question": "Will Goldman Sachs or any of its underwriting affiliates serve as the lead underwriter in SpaceX\u2019s initial public offering?",
+  "reason": "not-derivable",
+  "row": 214
+ },
+ "c5255017407@2025-02-13T19:40:04Z@6": {
+  "headline": "BRAZIL FINANCE MINISTER HADDAD, OVER U.S. TARIFFS ANNOUNCEMENTS: BEST TO WAIT RIGHT NOW",
+  "note": "a finance minister saying 'best to wait' is not directional for whether tariffs land",
+  "question": "Will Trump impose tariffs on Brazil in the first 100 days?",
+  "reason": "weak-inference",
+  "row": 129
+ },
+ "c5514603548@2026-02-10T19:20:12Z@6": {
+  "headline": "Olympics-Ice hockey-Italy just want to have fun against women's hockey giants",
+  "note": "an Italy human-interest piece; Canada's result is not in it",
+  "question": "Will Canada win the gold medal for Winter Olympics 2026: Women's Ice Hockey at the 2026 Milano Cortina Winter Olympics?",
+  "reason": "not-derivable",
+  "row": 311
+ },
+ "c5514603548@2026-02-19T16:20:16Z@6": {
+  "headline": "UPDATE 1-Olympics-Ice hockey-Switzerland beat Sweden in overtime to win women's bronze",
+  "note": "the body says Canada is still to PLAY for gold; the result is not in this article",
+  "question": "Will Canada win the gold medal for Winter Olympics 2026: Women's Ice Hockey at the 2026 Milano Cortina Winter Olympics?",
+  "reason": "not-derivable",
+  "row": 189
+ },
+ "c5589370149@2025-04-11T04:40:06Z@6": {
+  "headline": "UPDATE 1-Taiwan to be one of first to talk tariffs with US, president says",
+  "note": "the article is about Taiwan's tariff talks, not the order of US action on China",
+  "question": "Will Trump raise or lower tariffs on China first?",
+  "reason": "not-derivable",
+  "row": 321
+ },
+ "c5719703126@2026-01-14T19:00:13Z@6": {
+  "headline": "UPDATE 1-Soccer-Senegal snatch late winner to down Egypt and reach Cup of Nations final",
+  "note": "Senegal reaching the final says nothing about the other semi-final Nigeria was in",
+  "question": "Will Nigeria win the CAF Africa Cup of Nations Morocco 2025?",
+  "reason": "not-derivable",
+  "row": 171
+ },
+ "c5806827659@2025-12-11T17:00:11Z@6": {
+  "headline": "GOOGLE: INTRODUCING INTERACTIONS API, UNIFIED INTERFACE FOR INTERACTING WITH OUR MODELS, GEMINI 3 PRO, AND AGENTS LIKE GEMINI DEEP RESEARCH",
+  "note": "an API announcement does not report an LMArena score",
+  "question": "Will any Google Gemini 3 model score at least 1500 on LMArena by December 31?",
+  "reason": "weak-inference",
+  "row": 405
+ },
+ "c5866359839@2025-06-03T07:00:06Z@6": {
+  "headline": "UPDATE 3-Millions of South Koreans vote in presidential poll overshadowed by martial law crisis",
+  "note": "a 14-point lead over one rival does not establish a >50% vote share",
+  "question": "Will South Korea presidential election winner get over 50% of votes?",
+  "reason": "not-derivable",
+  "row": 50
+ },
+ "c5956900076@2025-06-29T13:30:07Z@6": {
+  "headline": "Motor racing-Verstappen out of Austrian Grand Prix",
+  "note": "Verstappen retiring should help Piastri, not sink him",
+  "question": "Will Oscar Piastri win the 2025 F1 Austrian Grand Prix?",
+  "reason": "anti-intuitive",
+  "row": 85
+ },
+ "c6107200169@2026-02-19T16:20:16Z@6": {
+  "headline": "UPDATE 1-Olympics-Ice hockey-Switzerland beat Sweden in overtime to win women's bronze",
+  "note": "the body says the US is still to PLAY for gold; the result is not in this article",
+  "question": "Will the United States of America win the gold medal for Winter Olympics 2026: Women's Ice Hockey at the 2026 Milano Cortina Winter Olympics?",
+  "reason": "not-derivable",
+  "row": 177
+ },
+ "c6593726427@2026-01-29T13:10:13Z@6": {
+  "headline": "UPDATE 3-Trump, Schumer seek deal to avert US government shutdown, NYT reports",
+  "note": "a compound market whose shutdown leg should RISE on a deal to avert one",
+  "question": "Will there be no US government shutdown by January 31 and will the Democratic Party win the House in 2026?",
+  "reason": "anti-intuitive",
+  "row": 376
+ },
+ "c6596200156@2025-11-21T11:10:10Z@6": {
+  "headline": "CANADA STOCKS-Canada futures slip as weak retail forecast and fed rate uncertainty cloud outlook",
+  "note": "'fed rate uncertainty' and 'little clarity' are not directional",
+  "question": "Will 2 Fed rate cuts happen in 2025?",
+  "reason": "weak-inference",
+  "row": 79
+ },
+ "c6754475148@2025-05-03T21:20:05Z@6": {
+  "headline": "MAX VERSTAPPEN PUTS RED BULL ON POLE POSITION FOR THE MIAMI FORMULA ONE GRAND PRIX",
+  "note": "constructor standings from one pole position",
+  "question": "Will Ferrari have the 2nd highest Constructor score at the 2025 Miami Grand Prix?",
+  "reason": "needs-domain-knowledge",
+  "row": 322
+ },
+ "c6793030459@2025-04-01T01:40:06Z@6": {
+  "headline": "SOUTH KOREAN COURT TO DELIVER RULING ON PRESIDENT YOON SUK YEOL'S IMPEACHMENT ON APRIL 4 - YONHAP CITING PARLIAMENT JUDICIARY COMMITTEE CHAIRMAN",
+  "note": "'7-8 justices' is a count bucket, like the margin markets already excluded",
+  "question": "Will 7-8 justices on South Korea's Constitutional Court vote for Yoon's impeachment before May?",
+  "reason": "bucket-question",
+  "row": 165
+ },
+ "c6799777318@2026-03-26T20:40:28Z@6": {
+  "headline": "Tennis-Gauff crushes Muchova to reach Miami Open final",
+  "note": "the article is about Gauff reaching the final; Sabalenka is unmentioned",
+  "question": "Will Aryna Sabalenka win the 2026 women's singles tournament at the Miami Open?",
+  "reason": "not-derivable",
+  "row": 80
+ },
+ "c6858321352@2025-02-19T14:00:04Z@6": {
+  "headline": "ALIBABA AND CHINESE STATE FUNDS HAVE EXPRESSED INTEREST IN INVESTING IN DEEPSEEK- THE INFORMATION",
+  "note": "interest in investing in DeepSeek is not having a #1 model",
+  "question": "Will Alibaba have a #1 AI model this year?",
+  "reason": "weak-inference",
+  "row": 82
+ },
+ "c6906966036@2026-03-12T12:10:38Z@6": {
+  "headline": "RPT-EIGHTCO: CLOSING INITIAL STRATEGIC INVESTMENTS OF $50 MLN IN OPENAI, $25 MLN IN MRBEAST & BEAST INDUSTRIES",
+  "note": "an equity investment in MrBeast is not a view count",
+  "question": "100m views on a MrBeast video in the first week by March 31?",
+  "reason": "weak-inference",
+  "row": 392
+ },
+ "c6953170019@2025-05-08T07:40:06Z@6": {
+  "headline": "Indian rupee options volume surges post India-Pakistan flare-up",
+  "note": "a surge in rupee options volume entails nothing about another strike",
+  "question": "Another India military strike on Pakistan by Friday?",
+  "reason": "weak-inference",
+  "row": 30
+ },
+ "c7348986140@2026-04-29T01:50:04Z@6": {
+  "headline": "GLOBAL MARKETS-Stocks retreat on Iran, AI concerns as Fed meeting looms",
+  "note": "'stocks retreat as Fed meeting looms' is not directional for a September cut",
+  "question": "Fed rate cut by September 2026 meeting?",
+  "reason": "weak-inference",
+  "row": 142
+ },
+ "c7383076934@2026-02-20T15:10:23Z@6": {
+  "headline": "Olympics-Ice hockey-Captain Crosby not in Canada's semi-final line-up after injury",
+  "note": "Crosby missing the semi helps Finland WIN it and so reach the GOLD game, which lowers a bronze market",
+  "question": "Will Finland win the Men's Ice Hockey bronze medal at the 2026 Winter Olympics?",
+  "reason": "anti-intuitive",
+  "row": 229
+ },
+ "c7598233824@2026-05-27T14:50:03Z@6": {
+  "headline": "CANADA STOCKS-TSX falls as prospects of US-Iran deal weigh on energy stocks",
+  "note": "the body reports a draft framework for a deal, which should raise a deal market, not cut it",
+  "question": "US-Iran nuclear deal by June 30?",
+  "reason": "anti-intuitive",
+  "row": 267
+ },
+ "c7789476956@2025-08-17T12:50:06Z@6": {
+  "headline": "BOTH UKRAINE AND RUSSIA WILL HAVE TO MAKE CONCESSIONS TO GET A PEACE DEAL - RUBIO",
+  "note": "'both sides must make concessions' is not directional for a prisoner exchange",
+  "question": "Russia x Ukraine prisoner exchange by August 31?",
+  "reason": "weak-inference",
+  "row": 430
+ },
+ "c7899858165@2025-04-08T12:40:05Z@6": {
+  "headline": "BILL ACKMAN - ADVOCATING FOR A 30, 60, OR 90- DAY PAUSE BEFORE THE TARIFFS ARE IMPLEMENTED TOMORROW - X POST",
+  "note": "Bill Ackman advocating for a pause is not Trump granting one",
+  "question": "Will Trump reduce or pause tariffs on China before June?",
+  "reason": "weak-inference",
+  "row": 94
+ },
+ "c8076428569@2026-03-03T16:30:47Z@6": {
+  "headline": "GOOGLE: INTRODUCING GEMINI 3.1 FLASH-LITE, OUR FASTEST AND MOST COST-EFFICIENT GEMINI 3 SERIES MODEL - BLOG",
+  "note": "Flash-Lite is the cheap model, not evidence of a #2 frontier model",
+  "question": "Will Google have the #2 AI model at the end of March 2026?",
+  "reason": "weak-inference",
+  "row": 150
+ },
+ "c8104712923@2025-08-07T11:40:03Z@6": {
+  "headline": "UPDATE 1-Trump: Important that Middle Eastern countries join Abraham Accords",
+  "note": "a generic call for Middle Eastern countries to join; Azerbaijan unmentioned",
+  "question": "Will Azerbaijan join the Abraham Accords in 2025?",
+  "reason": "subject-not-named",
+  "row": 159
+ },
+ "c8149150549@2025-06-23T13:20:06Z@6": {
+  "headline": "Newscasts - Putin tells Iran's foreign minister aggression against Iran groundless",
+  "note": "Putin calling aggression groundless entails nothing about further US action",
+  "question": "Another US military action against Iran by June 30?",
+  "reason": "weak-inference",
+  "row": 149
+ },
+ "c8167242842@2025-05-28T14:00:06Z@6": {
+  "headline": "UPDATE 1-Soccer-Chelsea and Betis fans clash before Conference League final",
+  "note": "fans clashing before the final says nothing about who won it",
+  "question": "Will Chelsea win the 2025 UEFA Conference League?",
+  "reason": "not-derivable",
+  "row": 111
+ },
+ "c8235296672@2026-04-29T05:50:04Z@6": {
+  "headline": "LIVE MARKETS-Fed sails into unchartered waters as Powell bows out",
+  "note": "'Powell bows out' should raise the chance he departs, not cut it by a fifth",
+  "question": "Will Jerome Powell depart as Fed Chair by May 16 2026?",
+  "reason": "anti-intuitive",
+  "row": 138
+ },
+ "c8440341421@2025-05-21T14:50:06Z@6": {
+  "headline": "UPDATE 1-South African rand near five-month high before Trump meeting",
+  "note": "counting how many times a word is said during an event",
+  "question": "Will Trump say \"Africa\" 8+ times during events with South African President on May 21?",
+  "reason": "absurd-question",
+  "row": 93
+ },
+ "c8449024482@2025-11-24T06:50:07Z@6": {
+  "headline": "RPT-ROI-Diesel doesn't share crude's optimism about Ukraine peace plan: Bousso",
+  "note": "an opinion column on diesel vs crude spreads; no peace-plan development reported",
+  "question": "Will Trump release a new Russia x Ukraine peace plan by November 30?",
+  "reason": "not-derivable",
+  "row": 275
+ },
+ "c8449024482@2025-11-24T10:10:07Z@6": {
+  "headline": "UPDATE 1-Kremlin says it will wait to see how talks between US and Ukraine on a potential peace plan pan out",
+  "note": "the body says the US and Ukraine drafted a 'refined peace framework', against the move",
+  "question": "Will Trump release a new Russia x Ukraine peace plan by November 30?",
+  "reason": "anti-intuitive",
+  "row": 391
+ },
+ "c8505883557@2025-04-28T12:20:05Z@6": {
+  "headline": "Tennis-Play suspended at Madrid Open over large-scale power outage",
+  "note": "a city-wide power outage suspending play says nothing about who wins the tournament",
+  "question": "Will Coco Gauff win the 2025 Women's Madrid Open?",
+  "reason": "not-derivable",
+  "row": 269
+ },
+ "c8505883557@2025-04-28T15:30:05Z@6": {
+  "headline": "UPDATE 1-Tennis-Play cancelled at Madrid Open over large-scale power outage",
+  "note": "same outage story",
+  "question": "Will Coco Gauff win the 2025 Women's Madrid Open?",
+  "reason": "not-derivable",
+  "row": 270
+ },
+ "c8525191086@2025-10-24T17:40:04Z@6": {
+  "headline": "WRAPUP 4-US consumer inflation cools in September; government shutdown threatens next report",
+  "note": "'next report during the shutdown' is ambiguous when the shutdown threatens to delay the report past itself",
+  "question": "Next BLS jobs report during government shutdown?",
+  "reason": "ambiguous-question",
+  "row": 192
+ },
+ "c8600560337@2026-04-24T17:10:05Z@6": {
+  "headline": "Newscasts - Justice Department to close investigation into Fed Chair Powell",
+  "note": "closing the probe 'removes an obstacle to Warsh's confirmation', which should raise a Powell-departure market, not cut it",
+  "question": "Jerome Powell out as Fed Chair by June 30, 2026?",
+  "reason": "anti-intuitive",
+  "row": 249
+ },
+ "c8735081925@2026-05-07T09:30:10Z@6": {
+  "headline": "METALS-Copper holds steady, supported by US-Iran peace proposal",
+  "note": "copper-market sentiment; no development named beyond 'hopes'",
+  "question": "US x Iran peace deal before Trump visits China?",
+  "reason": "weak-inference",
+  "row": 366
+ },
+ "c8827226542@2025-08-16T07:10:10Z@6": {
+  "headline": "UKRAINIAN PRESIDENT ZELENSKY IS PLANNING TO COME TO MEET PRESIDENT TRUMP IN WASHINGTON AS SOON AS MONDAY - AXIOS REPORTER BARAK RAVID ON X",
+  "note": "a bilateral Zelensky-Trump meeting is not the trilateral the market asks about",
+  "question": "Trump, Putin, and Zelensky meet together by September 30?",
+  "reason": "weak-inference",
+  "row": 346
+ },
+ "c8932405350@2025-10-29T06:40:14Z@6": {
+  "headline": "UPDATE 1-South Korea awards Trump its highest medal, gifts him a golden crown",
+  "note": "a medal and a gold crown; the body never reports an agreement was reached",
+  "question": "Will Trump agree to a tariff agreement with South Korea in October?",
+  "reason": "not-the-event",
+  "row": 10
+ },
+ "c8977656087@2026-01-15T09:40:14Z@6": {
+  "headline": "TURKISH FOREIGN MINISTER: TURKEY OPPOSED TO MILITARY INTERVENTION AGAINST IRAN",
+  "note": "Turkey's opposition to intervention is not directional for an Iranian strike on US forces",
+  "question": "Iran strike on US military by January 31?",
+  "reason": "weak-inference",
+  "row": 406
+ },
+ "c9000218117@2025-05-04T18:10:05Z@6": {
+  "headline": "ROMANIAN HARD-RIGHT FRONTRUNNER SIMION SAYS WANTS TO REASSURE ROMANIANS THEIR CONFIDENCE WILL NOT BE BETRAYED",
+  "note": "a reassurance quote; the 'frontrunner' label alone is not unmistakable (row 71 is the exit poll and is kept)",
+  "question": "Will George Simion win the Romanian presidential election?",
+  "reason": "weak-inference",
+  "row": 68
+ },
+ "c9015278196@2025-05-10T17:30:06Z@6": {
+  "headline": "UPDATE 2-Pope Leo visits Pope Francis' tomb and Marian shrine on first trip outside Vatican",
+  "note": "the Pope's first trip outside the Vatican says nothing about meeting Trump",
+  "question": "Will Trump meet Pope Leo XIV before August?",
+  "reason": "not-derivable",
+  "row": 410
+ },
+ "c9113587320@2026-03-27T00:10:34Z@6": {
+  "headline": "EXCLUSIVE-China's top chipmaker has supplied chipmaking tech to Iran military, US officials say",
+  "note": "SMIC supplying chip tools entails nothing about when the campaign ends",
+  "question": "Military action against Iran ends by May 31, 2026?",
+  "reason": "weak-inference",
+  "row": 208
+ },
+ "c9113587320@2026-04-07T18:30:14Z@6": {
+  "headline": "POPE CALLS THREATS AGAINST ALL PEOPLE OF IRAN 'UNACCEPTABLE'",
+  "note": "the Pope calling threats unacceptable says nothing about the campaign ending",
+  "question": "Military action against Iran ends by April 30, 2026?",
+  "reason": "not-derivable",
+  "row": 21
+ },
+ "c9133218154@2025-10-04T04:00:03Z@6": {
+  "headline": "JAPAN RULING LIBERAL DEMOCRATIC PARTY BEGINS VOTE FOR LEADERSHIP ELECTION THAT WILL LIKELY DETERMINE NEXT PRIME MINISTER",
+  "note": "'LDP begins vote' never names Takaichi",
+  "question": "Will Sanae Takaichi be the next Prime Minister of Japan?",
+  "reason": "not-the-event",
+  "row": 6
+ },
+ "c9185735469@2025-05-13T19:20:06Z@6": {
+  "headline": "REFILE-UPDATE 12-Trump says US to lift Syria sanctions, secures $600 billion Saudi deal",
+  "note": "a $600bn Saudi investment package is not a nuclear agreement",
+  "question": "US-Saudi Arabia nuclear deal before July?",
+  "reason": "weak-inference",
+  "row": 356
+ },
+ "c9277666629@2026-03-03T17:00:38Z@6": {
+  "headline": "RPT-TRUMP: EXPECTS OIL PRICES TO DROP AS SOON AS IRAN ACTION ENDS",
+  "note": "Trump forecasting oil prices after the campaign is not European military action",
+  "question": "France, UK, or Germany military action against Iran by March 31?",
+  "reason": "weak-inference",
+  "row": 418
+ },
+ "c9277666629@2026-03-03T20:30:40Z@6": {
+  "headline": "MERZ: NOT SURE IF MILITARY STRIKES WILL SPARK INTERNAL CHANGE IN IRAN GOVERNMENT",
+  "note": "Merz musing on whether strikes change the regime is not European military action",
+  "question": "France, UK, or Germany military action against Iran by March 31?",
+  "reason": "weak-inference",
+  "row": 380
+ },
+ "c9300097324@2026-04-17T12:50:47Z@6": {
+  "headline": "Iran's foreign minister says passage of vessels via Hormuz Strait is open during ceasefire",
+  "note": "commercial passage reopening is not the Netherlands sending warships",
+  "question": "Will the Netherlands send warships through the Strait of Hormuz by April 30, 2026?",
+  "reason": "subject-not-named",
+  "row": 288
+ },
+ "c9390422247@2025-10-17T22:00:17Z@6": {
+  "headline": "TRUMP: JUST SIGNED A COMMUTATION, RELEASING GEORGE SANTOS FROM PRISON, IMMEDIATELY",
+  "note": "a commutation is not a pardon; the market resolved yes but a careful reader would not",
+  "question": "Will Trump pardon George Santos in 2025?",
+  "reason": "ambiguous-question",
+  "row": 1
+ },
+ "c9416630740@2025-03-10T08:40:04Z@6": {
+  "headline": "ROMANIAN FAR-RIGHT POLITICIAN CALIN GEORGESCU TO CHALLENGE BARRED PRESIDENTIAL ELECTION BID AT CONSTITUTIONAL COURT - ADVISER",
+  "note": "an election ban challenge is not a criminal conviction",
+  "question": "Romanian politician Georgescu guilty in 2025?",
+  "reason": "weak-inference",
+  "row": 263
+ },
+ "c9416630740@2025-03-10T11:30:05Z@6": {
+  "headline": "UPDATE 2-Romanian far-right candidate Calin Georgescu to challenge election ban",
+  "note": "an election ban is not a criminal conviction",
+  "question": "Romanian politician Georgescu guilty in 2025?",
+  "reason": "weak-inference",
+  "row": 210
+ },
+ "c9547453426@2026-01-09T07:30:09Z@6": {
+  "headline": "UPDATE 2-Oil advances on concerns about supply disruptions in Venezuela, Iran",
+  "note": "oil price commentary; no ship seizure mentioned in headline or body",
+  "question": "U.S. forces seize another Venezuela-linked oil ship by January 10, 2026?",
+  "reason": "subject-not-named",
+  "row": 17
+ },
+ "c9605081846@2025-06-09T19:50:06Z@6": {
+  "headline": "Trump disse que n\u00e3o abandonaria o servi\u00e7o Starlink de Elon Musk",
+  "note": "a Portuguese-language item about not abandoning Starlink is not a meeting",
+  "question": "Will Trump meet with Elon Musk by December 31?",
+  "reason": "weak-inference",
+  "row": 420
+ },
+ "c9690589568@2025-09-01T13:00:04Z@6": {
+  "headline": "Turkey's Erdogan tells Iran's Pazeshkian that continuing nuclear talks useful",
+  "note": "Erdogan's view on talks is not evidence that US-Iran talks resume",
+  "question": "US x Iran nuclear talks resume by December 31?",
+  "reason": "weak-inference",
+  "row": 196
+ },
+ "c9755922255@2025-11-18T15:50:04Z@6": {
+  "headline": "ALPHABET'S <GOOGL.O> GOOGLE LAUNCHES GEMINI 3 AI MODEL",
+  "note": "launching the model does not report a FrontierMath score",
+  "question": "Will Google Gemini 3 score at least 40% on the FrontierMath Benchmark?",
+  "reason": "not-derivable",
+  "row": 309
+ },
+ "c9994232511@2026-04-07T15:10:22Z@6": {
+  "headline": "OIL FUTURES EXTEND GAINS, U.S. CRUDE UP BY $5 A BARREL AHEAD OF US PRESIDENT DONALD TRUMP'S DEADLINE FOR IRAN TO OPEN STRAIT OF HORMUZ",
+  "note": "oil EXTENDING gains is the opposite signal to traffic returning to normal",
+  "question": "Strait of Hormuz traffic returns to normal by end of April?",
+  "reason": "weak-inference",
+  "row": 287
+ },
+ "c9994232511@2026-04-07T19:10:20Z@6": {
+  "headline": "PAKISTAN PM SHARIF: REQUESTS IRANIAN BROTHERS TO OPEN STRAIT OF HORMUZ FOR CORRESPONDING PERIOD OF TWO WEEKS AS GOODWILL GESTURE",
+  "note": "a third party requesting that the strait be opened is not evidence it was",
+  "question": "Strait of Hormuz traffic returns to normal by end of April?",
+  "reason": "weak-inference",
+  "row": 98
+ }
+}

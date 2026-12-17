@@ -1,0 +1,18 @@
+# Arm B — OpenForecaster reproduction. Ordinary text probabilities.
+#
+# This is the reference arm. It changes nothing from _base.yaml except to state
+# explicitly that the probability travels as text, so that a diff against an
+# arm config shows the whole intervention.
+
+extends: _base.yaml
+
+arm:
+  name: baseline
+  brief_arm: "B — OpenForecaster reproduction"
+  probability_input: text
+  probability_output: text
+  prompt_variant: baseline          # the released prompt, verbatim
+  vocabulary_changes: none
+  head: none
+
+deviations: []                      # none: this arm IS the reference

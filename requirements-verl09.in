@@ -1,0 +1,52 @@
+# Resolution INPUT for the VeRL 0.9.1 training stack -- the port that lets
+# surgery, SFT and RL run on gemma-4-26B-A4B-it and Qwen3.8-27B as well as
+# Qwen3-8B. The old stack (requirements-verl.in: vendored VeRL 0.5.0.dev,
+# vllm 0.8.4, transformers 4.57.6) cannot: transformers 4.57.6 does not know
+# `gemma4` or `qwen3_5`, and vllm 0.8.4's registry carries neither
+# (pythia/slurm_check_verl_arch.sh, jobs 324152 and 324336).
+#
+# VeRL 0.9.1 ON ITS OWN PINS, not a hand-mixed set. Its `vllm` extra fixes
+# vllm 0.24.0, torch 2.11.0 and transformers 5.9.0, and that set was checked
+# before it was chosen: vllm 0.24.0's registry carries Gemma4- and
+# Qwen3_5ForConditionalGeneration, and transformers 5.9.0 loads all three
+# checkpoints with <|prob|> one atomic token that survives
+# skip_special_tokens.
+#
+# NO FLASH-ATTN. Its 2.8.x wheel links GLIBC_2.32 and these nodes are glibc
+# 2.28 (see requirements-verl.in). VeRL 0.9.1 imports flash_attn only behind
+# guards, so the stack runs on SDPA; the cost is that use_remove_padding has
+# to be off.
+#
+# The lock is resolved for x86_64-manylinux_2_28 against the cu130 index
+# (the label venv already runs torch 2.14+cu130 on these nodes, so the driver
+# is new enough) and published to /data/lab/prob_token/requirements-verl09.lock.
+verl[vllm]==0.9.1
+
+# QWEN3.8's LINEAR-ATTENTION LAYERS. Qwen3_5 is a hybrid: some layers are
+# gated-delta-net (recurrent, vLLM treats them like Mamba state).
+#
+# THE JIT TRAP. vLLM's default GDN prefill backend is FlashInfer, which
+# JIT-compiles C++20, and these nodes' host compiler predates C++20
+# ("libcu++ requires at least C++ 17", job 324444). ninja is ALWAYS in this
+# venv -- vllm and flashinfer-python both depend on it -- but job 324418 ran
+# without the venv's bin on PATH, so the build failed at its first step and
+# vLLM fell back. Putting bin on PATH (job 324444) let the build start, and
+# then it failed FATALLY mid-generate. So: callers do NOT put the venv's bin
+# on PATH, and they select gdn_prefill_backend="triton" explicitly, so no
+# C++ build is ever attempted on a node that cannot finish one.
+# The TRAINING forward over those layers: VeRL 0.9.1 pins exactly this in its
+# own `fsdp` extra. Without it transformers falls back to a pure-torch
+# recurrence, correct but slow enough to matter at 27B. Triton-only, so the
+# glibc 2.28 problem that rules out flash-attn does not apply.
+flash-linear-attention==0.5.2
+
+# CCCL (pulled in for TileLang's JIT) refuses to compile unless nvcc's
+# major.minor equals the CUDA runtime headers' -- cudart is 13.0 (torch
+# cu130), and the unpinned resolve picks nvcc 13.2, so every TileLang kernel
+# failed to build (27B SFT job 324747). fla needs TileLang for Qwen3.8's
+# gated-delta-rule backward on Hopper, because it refuses triton < 3.7.1
+# there (fla #640). Published as requirements-verl09-nvcc130.lock; costs
+# cuda-tile 1.3.0 -> 1.1.0.
+nvidia-cuda-nvcc==13.0.*
+nvidia-cuda-crt==13.0.*
+nvidia-nvvm==13.0.*

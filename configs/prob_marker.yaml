@@ -1,0 +1,206 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# 2026-10-09: the argument below is SUPERSEDED. Read this first.
+#
+# The header rejects head.type=scalar_sigmoid because "p is a DETERMINISTIC
+# function of h", so the head carries no log-probability and a REINFORCE-style
+# objective gives it no gradient. That diagnosis was right and the conclusion
+# drawn from it was wrong.
+#
+# The probability MUST be a deterministic function of the hidden state. The
+# <|prob|> token means "this state denotes this number"; a sampled readout
+# makes it denote a distribution, and it made the measurement incoherent --
+# training scored one draw while validation reported another, and the gap
+# between the two reads is Var(p), measured at 0.0165 on the 10-bit head,
+# four times the 0.0041 noise floor and larger than any difference between the
+# arms. ActorProbReadout.collect now enforces determinism unconditionally.
+#
+# The gradient problem the header worried about is real and has a different
+# answer than sampling. The exact objective differentiates
+#
+#     E[(p - y)^2] = (E[p] - y)^2 + Var(p)
+#
+# with respect to the head and the hidden state directly, so the head gets a
+# pathwise gradient with no log-probability and no importance ratio. Its
+# variance half doubles as a penalty on the internal distribution being
+# non-degenerate, which makes the determinism exact rather than nominal. And
+# the TOKENS remain the action -- they fix the hidden state, which fixes p --
+# so GRPO still credits the reasoning as it always did.
+#
+# What this means for the choice of head: the live arms use
+# EncoderSimilarityHead (Fourier codes over the grid) and FactorizedDigitHead
+# (per-place categoricals, the FoNE and BitTokens geometry). Both read out
+# deterministically via expected_value. BucketHead is kept as the
+# no-imposed-geometry control. The header's ranking of the candidates still
+# describes how each head's distribution is SHAPED; ignore what it says about
+# needing a log-probability.
+#
+# Action mode, which that argument existed to justify, is deleted. Its six
+# runs are in notes/experimental_log.md.
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Arm B — [PROB]-out: ONE marker token, value read off the hidden state.
+#
+# THE HEADLINE TREATMENT ARM (decision D16, superseding D1).
+#
+# Why this head and not a plain scalar
+# ------------------------------------
+# The requirement is "one <|prob|> token, the scalar read off the hidden state,
+# quantised to 0.001". Those three together pin the head down to exactly one
+# choice, and it is worth writing out why, because the obvious reading --
+# LayerNorm + Linear(h) -> sigmoid -> p -- cannot be trained by GRPO at all.
+#
+#   head.type=scalar_sigmoid:  p is a DETERMINISTIC function of h. The head's
+#       parameters appear nowhere in any log pi(a|s) term, and policy gradient
+#       treats the reward as a constant, so dL/d(head) is exactly zero. Measured,
+#       not argued: ScalarSigmoidHead.forward(...).log_prob is None. The head
+#       would sit at its initialisation forever while the backbone trained
+#       around it. The earlier version of this file called this "not explored by
+#       the policy", which understated it -- it is not trained by the policy.
+#
+#   head.type=beta:  stochastic and continuous, so there IS a gradient, but
+#       log pi is a DENSITY. Measured above: it comes out POSITIVE (+0.108),
+#       because a density may exceed 1. Summing a density with the LM head's
+#       token log-probs into one PPO ratio is not a well-formed objective, and
+#       the value changes under reparameterisation of p. That is the "one
+#       genuinely new piece of GRPO mathematics" the old config mentioned, and
+#       it is avoidable.
+#
+#   head.type=bucket (THIS ARM):  a categorical head over the 1001-point grid,
+#       reading the hidden state at the <|prob|> position. Gives a true
+#       log-prob (<= 0), so the sequence log-prob factorises cleanly:
+#
+#           log pi(sequence) = log P(<|prob|> | LM head) + log P(bin | h)
+#
+#       Both terms categorical, both from the actor, no change to VeRL's PPO
+#       mathematics. The quantisation requirement is what makes this work: a
+#       grid turns an ill-posed continuous density into an ordinary categorical
+#       action.
+#
+# So the 0.001 grid is not a concession here, it is load-bearing.
+#
+# What this arm costs that prob_bucket did not
+# --------------------------------------------
+# The sampled bin IS part of the action, so it must be drawn DURING the rollout
+# -- a recompute-pass readout would score the policy against a value the policy
+# never proposed. That means the in-rollout head
+# (src/prob_token/vllm_worker.py) is now on the critical path, including its
+# compile-cache hazard (gotcha (b) in that module: a warm torch.compile artifact
+# from a run without the head is a valid cache hit for a run WITH it, and the
+# head is then silently dropped -- which would read as a clean refutation of H1).
+# VLLM_DISABLE_COMPILE_CACHE=1 and a load-time assertion are both mandatory.
+#
+# How it compares to prob_bucket, which remains the fallback arm
+# --------------------------------------------------------------
+#   added vocabulary rows:   1        vs  1001   (+6.0M params)
+#   added head parameters:   4.1M     vs  0
+#   rollout engine change:   REQUIRED vs  none
+#   grid resolution:         0.001    vs  0.001  (identical, by construction)
+#   reward path:             identical -- both serialise through
+#                            upstream_bridge.representable(), so upstream's
+#                            unmodified parser scores both arms
+#
+# The two arms therefore differ in WHERE the grid lives (LM head vs a dedicated
+# head) while holding the grid itself, the reward, and the forecast resolution
+# fixed. That is a sharper ablation than either arm against the baseline alone.
+
+extends: _base.yaml
+
+arm:
+  name: prob_marker
+  brief_arm: "B — [PROB]-out (one marker, categorical readout over the grid)"
+  probability_input: text
+  probability_output: marker_head
+  prompt_variant: prob_marker
+
+vocabulary:
+  scheme: marker
+  marker: "<|prob|>"
+  init_strategy: digits
+  init_std: 0.02
+  # Qwen3 pads its embedding matrix above len(tokenizer) (151936 vs 151669), so
+  # a single added token fits in the spare rows and no resize happens at all.
+  # This is a strictly smaller perturbation of the released checkpoint than
+  # prob_bucket's 1001 rows.
+  forces_embedding_resize: false
+
+head:
+  # Selected per run by PROB_HEAD_FILE, not here: the backbone is shared
+  # across readouts and each fitted head is a separate file beside it. The
+  # values below describe what the RL arms actually load.
+  type: scalar_sigmoid              # the only head family in the project
+  hidden_size: 4096
+  # Measured, not estimated, and checked by
+  # tests/test_config_matches_the_code.py so this cannot drift again -- which
+  # is how the old entry came to claim 4109289 for a head with 73728.
+  # Each count INCLUDES the LayerNorm prenorm (8192).
+  #
+  # THE OTHER ENTRIES ARE GONE WITH THEIR HEADS. encoder_similarity_fourier,
+  # factorized_digits_b10_d3/b2_d10 and bucket_control named the fourier,
+  # per-digit-classifier and 1001-way-classifier readouts, all removed: the
+  # only path now is a sigmoid regressor. n_buckets and temperature went too
+  # -- a deterministic scalar has no grid to resolve and no softmax to
+  # temper.
+  parameters:
+    scalar_sigmoid: 12289             # Linear(4096 -> 1) + bias + prenorm
+  prenorm: true                     # decision D6: the backbone's hidden state
+                                    # is ~96 in norm vs ~1.1 for embeddings
+  lr: 1.0e-5                        # PROB_HEAD_LR. 1e-4 was the figure from a
+                                    # 1024-dim probe and was never run at 4096
+  readout: actor_readout            # prob_token/actor_readout.py, on the FSDP
+                                    # actor's lm_head pre-hook. NOT the vllm
+                                    # worker: the rollout engine holds a stale
+                                    # weight copy and load_weights skips
+                                    # prob_head.*, so a value read there would
+                                    # not come from the policy being trained
+  deterministic: true               # INVARIANT, not a setting. See the note at
+                                    # the top of this file and collect()
+  init_to_uniform_at_half: true     # start from p = 0.5, not a random edge
+                                    # (brief section 21 edge-collapse)
+
+deviations:
+  - id: prompt_format_sentence
+    what: "As prob_bucket: one replaced output-format sentence."
+    why: "the arm cannot be run without telling the model the output format"
+    bounded_by: "one replaced span; char delta logged (decision D8)"
+    reported_as: "format_deviation_report() into run_metadata.json"
+  - id: added_head_parameters
+    what: >
+      LayerNorm(4096) + Linear(4096 -> 1001): 4,109,289 parameters, against
+      prob_bucket's 6.0M added embedding parameters.
+    why: "this is the intervention under test"
+    bounded_by: "4.1M of ~8B; comparable to prob_bucket's 6.0M, and it adds no\n      vocabulary rows at all -- Qwen3's padded embedding absorbs the single\n      token, so embedding_rows is 151936 before AND after (measured)"
+    reported_as: "parameter counts for all arms in Table 1"
+  - id: head_learning_rate
+    what: "The head uses a separate learning rate from the backbone."
+    why: >
+      A near-uniform-initialised readout on a hidden state of norm ~96 needs a
+      different step size than the backbone; sharing one would either stall the
+      head or saturate it (decision D6).
+    bounded_by: "one extra optimizer group; backbone LR unchanged at 5e-6"
+    reported_as: "both LRs in run_metadata; a confound to note in Limitations"
+  - id: rollout_engine_modified
+    what: >
+      The rollout runs under ProbHeadWorker, a vLLM worker subclass that
+      installs the head before CUDA-graph capture, selected config-only through
+      VeRL's engine_kwargs.vllm.worker_cls passthrough.
+    why: >
+      The sampled bin is part of the action, so it must be drawn by the rollout
+      policy or the PPO ratio is computed against a value the policy never
+      proposed.
+    bounded_by: >
+      No change to VeRL or to vLLM source; a worker subclass plus
+      VLLM_DISABLE_COMPILE_CACHE=1. The baseline arm runs the stock worker, so
+      this is a difference between the arms and must be reported as one.
+    reported_as: >
+      Stated in Method. The head-liveness assertion and the emitted-probability
+      histogram go into run_metadata.json; a GPU validation job (the analogue of
+      the bucket arm's job 254443) must pass before any multi-day run starts.
+  - id: two_term_log_prob
+    what: >
+      The sequence log-prob gains a second categorical term, log P(bin | h),
+      alongside the LM head's log P(<|prob|>).
+    why: "it is the log-prob of part of the action; omitting it would bias GRPO"
+    bounded_by: >
+      Both terms are categorical log-probs from the same actor, so the PPO ratio
+      and the KL penalty keep their usual form. No new estimator.
+    reported_as: "the decomposition, and each term's entropy, logged per step"
